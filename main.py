@@ -16,10 +16,6 @@ def main():
     n_bit = 1000000
     print("Starting generation")
     time.sleep(1)
-    for i in range(10):
-        run_experiment(n_bit, sources=['mouse', 'keyboard', 'system'], filename=f"trng_i{i}.txt")
-        print("\nAgain in 1 second")
-        time.sleep(1)
-
+    run_experiment(n_bit, sources=['mouse', 'keyboard', 'system'], filename=f"trng.txt")
 if __name__ == "__main__":
     main()

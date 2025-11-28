@@ -16,7 +16,7 @@ def mouse_plot():
         x, y = controller.position 
         x_coo.append(x)
         y_coo.append(y)
-        time.sleep(0.1)
+        #time.sleep(0.1)
 
     plt.title("Mouse coordinates")
     plt.scatter(x_coo, y_coo, s=0.5)

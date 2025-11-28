@@ -41,7 +41,7 @@ class TRNG:
                     bits = future.result()
                     if len(bits) > 0:
                         self.pool.add_source(bits)
-                del self.futures[src]
+                    del self.futures[src]
 
             if src not in self.futures:
                 collector = self.collectors_map[src]
